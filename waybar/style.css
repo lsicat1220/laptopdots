@@ -15,15 +15,15 @@ window#waybar.hidden {
 	opacity: 0.2;
 }
 
-#window {
-	margin-top: 6px;
-	padding-left: 10px;
-	padding-right: 10px;
-	border-radius: 10px;
-	transition: none;
-        color: white;
-	background: transparent;
-}
+/* #window { */
+/* 	margin-top: 6px; */
+/* 	padding-left: 10px; */
+/* 	padding-right: 10px; */
+/* 	border-radius: 10px; */
+/* 	transition: none; */
+/*         color: white; */
+/* 	background: transparent; */
+/* } */
 #workspaces {
 	margin-top: 6px;
 	margin-left: 12px;
@@ -78,7 +78,7 @@ window#waybar.hidden {
 #pulseaudio {
 	margin-top: 6px;
 	margin-left: 0px;
-	padding-left: 0px;
+	padding-left: 10px;
 	padding-right: 10px;
 	margin-bottom: 0px;
 	border-radius: 0px;
@@ -87,17 +87,22 @@ window#waybar.hidden {
 	background: transparent;
 }
 
-#battery {
+#wireplumber {
 	margin-top: 6px;
-	margin-left: 0px;
-	margin-right: 0px;
+	margin-right: 20px;
 	padding-left: 10px;
 	padding-right: 10px;
-	margin-bottom: 0px;
+	/* margin-bottom: 0px; */
 	border-radius: 0px;
-	transition: none;
+}
+
+#battery {
+	margin-top: 6px;
+	padding-left: 10px;
+	padding-right: 10px;
+	/* margin-bottom: 0px; */
+	border-radius: 0px;
 	color: #FFFFFF;
-	background: transparent;
 }
 
 #battery.charging, #battery.plugged {
@@ -106,19 +111,8 @@ window#waybar.hidden {
 
 #battery.critical:not(.charging) {
     color: #d00000;
-    animation-name: blink;
-    animation-duration: 0.5s;
-    animation-timing-function: linear;
-    animation-iteration-count: infinite;
-    animation-direction: alternate;
 }
 
-@keyframes blink {
-    to {
-        background-color: #BF616A;
-        color: #B5E8E0;
-    }
-}
 
 #backlight {
 	margin-top: 6px;
@@ -134,8 +128,8 @@ window#waybar.hidden {
 #clock {
 	margin-top: 6px;
 	margin-left: 0px;
-	padding-left: 2px;
-	padding-right: 2px;
+	padding-left: 10px;
+	padding-right: 10px;
 	margin-bottom: 0px;
 	border-radius: 1px;
 	margin-right: 6px;
