@@ -1,12 +1,11 @@
 vim.pack.add({
 	"https://github.com/sphamba/smear-cursor.nvim",
 	"https://github.com/nvim-tree/nvim-web-devicons",
-	"https://github.com/nvimdev/indentmini.nvim",
-	"https://github.com/OXY2DEV/markview.nvim"
+	"https://github.com/OXY2DEV/markview.nvim",
+	"https://github.com/lukas-reineke/indent-blankline.nvim"
 })
 
-require("indentmini").setup()
-
+require("ibl").setup();
 -- require("smear_cursor").setup({
 -- 		stiffness = 0.8,                      -- 0.6      [0, 1]
 --     trailing_stiffness = 0.6,             -- 0.45     [0, 1]

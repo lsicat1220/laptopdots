@@ -22,7 +22,6 @@ promptinit
 compinit
 # source /usr/share/zsh/plugins/zsh-autocomplete/zsh-autocomplete.plugin.zsh
 source /usr/share/zsh/plugins/zsh-autosuggestions/zsh-autosuggestions.plugin.zsh
-source ~/.zsh/powerlevel10k/powerlevel10k.zsh-theme
 
 export SUDO_EDITOR=/usr/bin/nvim
 alias hyprconf='nvim ~/.config/hypr/hyprland.conf'
@@ -31,7 +30,6 @@ alias grep='grep --color=auto'
 alias please='sudo $(fc -ln -1)'
 # To customize prompt, run `p10k configure` or edit ~/.p10k.zsh.
 ZSH_AUTOSUGGEST_STRATEGY=(completion)
-[[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
 
 export PATH=$PATH:/home/lorenzo/.spicetify
 export PATH=$PATH:/home/lorenzo/.dotnet/tools
@@ -56,3 +54,10 @@ unset __conda_setup
 # Created by `pipx` on 2025-10-01 17:22:42
 export PATH="$PATH:/home/lorenzo/.local/bin"
 source <(fzf --zsh)
+
+eval "$(starship init zsh)"
+bindkey -s ^f "tmux-sessionizer\n"
+
+
+# Added by Antigravity CLI installer
+export PATH="/home/lorenzo/.local/bin:$PATH"

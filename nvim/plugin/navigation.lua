@@ -4,7 +4,13 @@ vim.pack.add({
 })
 
 require("fzf-lua").setup({
-	fzf_colors = true
+	fzf_colors = true,
+	files = {
+		file_ignore_patterns = {
+			".git/",
+			"vendored/"
+		}
+	}
 })
 
 require("arrow").setup({
